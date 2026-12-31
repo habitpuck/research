@@ -1,0 +1,66 @@
+# Decisions and reasons
+
+What we decided while building HabitPuck, and why. **Based on** says how much is behind it: *evidence* (studies), *practice* (how other trackers do it), or *principle* (our own idea of a good product). Technical decisions are in the [code repo](https://github.com/habitpuck/habitpuck/blob/main/docs/planning/decisions.md).
+
+## The object
+
+**A device instead of an app.** *Principle, weak evidence.* It is always visible, does one thing and has a place. We do not claim that it works better than an app, because [nobody has shown that](devices.md).
+
+**Set up in the browser, use on the puck.** *Principle.* Typing on a round display is no fun. Everything you do once happens on a large screen, everything you do daily takes one tap.
+
+**It works without network and server.** *Principle.* A habit does not wait for Wi-Fi.
+
+**The puck has a face.** *Principle.* Every finished habit adds a piece to its smile. Without progress there is no smile yet, but never a sad face.
+
+## Counting
+
+**Logging takes one tap.** *Evidence, good.* [Recording what you do](evidence.md#recording-what-you-do) is the best supported technique of all. Every extra step works against it.
+
+**A target you missed does not count, but it is kept.** *Principle.* 40 of 60 seconds is not done, otherwise the target means nothing. The attempt stays in the log, because it shows where you are.
+
+**Goals per day, week or month.** *Practice.* Calling a friend is not a daily habit, and it does not have to pretend to be one.
+
+**One of several is enough.** *Principle.* "Some fresh air" can be a walk or ten minutes on the balcony. Groups make room for real days.
+
+**The day ends at midnight.** *Principle.* Other trackers stretch the day into the night. We chose the rule nobody has to look up.
+
+## Missing and returning
+
+**A missed day is information, not a failure.** *Evidence, moderate.* [One miss does no measurable harm](evidence.md#missing-a-day). No red, no "lost", no reproach.
+
+**The return gets the warmest welcome.** *Evidence, moderate.* In the largest field experiment on the topic, a small reward for coming back after a miss did best.
+
+**Streaks are optional, for each habit.** *Evidence, moderate.* They motivate while they last and [hurt when they break](evidence.md#streaks). You can switch them off, let them pause for a day, or keep them strict. We suggest *pause*. A broken streak is never announced.
+
+**No reset of what you achieved.** *Evidence, moderate.* New weeks help people start, but [wiping good results lowers motivation](evidence.md#fresh-starts).
+
+## Reminding and rewarding
+
+**A cue for every habit, if you like.** *Evidence, good in general, small for exercise.* "After brushing my teeth" [costs one sentence](evidence.md#cues-and-plans).
+
+**A time window, only while something is open, with a daily cap.** *Evidence, moderate.* That reminders help is fairly clear, [which form is best is not](evidence.md#reminders). The cap is our choice.
+
+**Instant, pleasant feedback.** *Principle, with indirect evidence.* What people enjoy, they keep doing. A vibration is [not the same as joy](evidence.md#immediate-rewards), so we call it good craft and nothing more.
+
+## Data
+
+**You own the log.** *Principle.* Every entry stays in your home and can be exported at any time.
+
+**Charts are left to others.** *Principle.* Home Assistant, Grafana and spreadsheets are good at it. HabitPuck shows today.
+
+## What we left out
+
+| Idea | Why |
+|---|---|
+| "66 days to a habit" | The famous figure is the median of 39 people. The [range](evidence.md#how-long-it-takes) runs from days to almost a year |
+| "Your phone drains your brain" | The study is famous, [replications disagree](evidence.md#what-we-do-not-claim) |
+| Stronger reminders after two missed days | No evidence, and pressure is what we want to avoid |
+| "Your longest streak was 23 days", right after it broke | Points at the loss. Fine in a look back at the year |
+| Points, levels, penalties, rankings | See [trackers.md](trackers.md#what-we-leave-out) |
+| A limit of eight habits | A hint does the same without locking anyone out |
+| Motivational quotes | We know of no evidence for them, and they get old fast |
+| Recognising activities by sensor | A promise we could not keep |
+
+## Who it is for
+
+**For all kinds of habits, not mainly for sport.** The first design was built on weight plates. It looked good and told everyone else that this was not for them. HabitPuck can count push-ups, but it is not a gym companion. How we sort habits: [taxonomy.md](taxonomy.md).
