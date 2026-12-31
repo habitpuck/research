@@ -7,7 +7,7 @@ What we do not know yet, and what might help to find out.
 | Does a separate device help people keep a habit longer than an app? | It is the reason HabitPuck exists, and [nobody has shown it](devices.md) | A proper study with two groups. We cannot do that alone |
 | How should HabitPuck support *not* doing something? | "No sugar" is common, and ticking it off in the evening [probably comes too late](evidence.md#not-doing-something) | Try a button for the moment of temptation. Does anyone press it? |
 | How many reminders are too many? | A reminder you ignore teaches you to ignore reminders | Compare your own weeks with a cap of one and of four |
-| Do the twelve kinds fit? | They come from us, not from a study | Collect habits that people place under "Everyday" because nothing else fits |
+| Do the 21 kinds fit? | They come from us, not from a study | Collect habits that people place under "Other" because nothing else fits |
 | Does the warm welcome after a break feel warm, or like being caught? | Tone decides | Ask people who came back after a week |
 | Does the face stay pleasant after three months? | Cute things wear off | Use it for three months |
 

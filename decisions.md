@@ -38,7 +38,7 @@ What we decided while building HabitPuck, and why. **Based on** says how much is
 
 **A cue for every habit, if you like.** *Evidence, good in general, small for exercise.* "After brushing my teeth" [costs one sentence](evidence.md#cues-and-plans).
 
-**A time window, only while something is open, with a daily cap.** *Evidence, moderate.* That reminders help is fairly clear, [which form is best is not](evidence.md#reminders). The cap is our choice.
+**At a time you choose, only while the habit is open, with at most two repeats.** *Evidence, moderate.* That reminders help is fairly clear, [which form is best is not](evidence.md#reminders). The number of repeats is our choice.
 
 **Instant, pleasant feedback.** *Principle, with indirect evidence.* What people enjoy, they keep doing. A vibration is [not the same as joy](evidence.md#immediate-rewards), so we call it good craft and nothing more.
 

@@ -64,7 +64,7 @@ Habit theory points the same way: repetition in a stable context is what makes b
 
 Timing reminders to the situation sounds convincing, but a review of such systems for physical activity called the research early-stage and drew no firm conclusion on effectiveness [13]. A small trial found tentative signs that prompts help when combined with a commitment [14].
 
-**In HabitPuck:** a time window instead of a fixed minute, silence once everything is done, and a cap per day. The exact cap is a design choice, not a finding.
+**In HabitPuck:** a time you choose yourself, at most two repeats, and silence once the habit is done. The exact number is a design choice, not a finding.
 
 ## Immediate rewards
 
