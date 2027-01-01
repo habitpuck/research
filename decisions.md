@@ -12,6 +12,8 @@ What we decided while building HabitPuck, and why. **Based on** says how much is
 
 **The puck has a face.** *Principle.* Every finished habit adds a piece to its smile. Without progress there is no smile yet, but never a sad face.
 
+**It needs no care.** *Principle.* A tracker that wants a routine of its own is [one more chore](voices.md). Once it is set up, nothing in HabitPuck waits to be tidied, read or confirmed.
+
 ## Counting
 
 **Logging takes one tap.** *Evidence, good.* [Recording what you do](evidence.md#recording-what-you-do) is the best supported technique of all. Every extra step works against it.
@@ -38,6 +40,8 @@ What we decided while building HabitPuck, and why. **Based on** says how much is
 
 **Streaks are optional, for each habit.** *Evidence, moderate.* They motivate while they last and [hurt when they break](evidence.md#streaks). You can switch them off, let them pause for a day, or keep them strict. We suggest *pause*. A broken streak is never announced.
 
+**Any day is a good day to return.** *Evidence, moderate.* Mondays help people start, but waiting for one turns a missed day into a missed week. So the welcome does not depend on the calendar.
+
 **No reset of what you achieved.** *Evidence, moderate.* New weeks help people start, but [wiping good results lowers motivation](evidence.md#fresh-starts).
 
 ## Reminding and rewarding
@@ -56,6 +60,10 @@ What we decided while building HabitPuck, and why. **Based on** says how much is
 
 **The puck shows today, the web app the past.** *Principle.* First we wanted to leave all charts to other programs. But not everyone runs Home Assistant, and looking back is when a log pays off. So months, records and a review of the year belong in HabitPuck itself. They describe and never judge.
 
+**What you did stays, whatever you change.** *Principle.* A new goal applies from now on. Earlier days are judged by the goal they had.
+
+**Never how much time is left.** *Principle.* Some trackers show a whole life as dots. That drives some people and [frightens others](voices.md). We look back at what was done, and only when asked.
+
 ## What we left out
 
 | Idea | Why |
@@ -66,6 +74,7 @@ What we decided while building HabitPuck, and why. **Based on** says how much is
 | "Your longest streak was 23 days", right after it broke | Points at the loss. Fine in a look back at the year |
 | Points, levels, penalties, rankings | See [trackers.md](trackers.md#what-we-leave-out) |
 | A limit on the number of habits | A hint does the same without locking anyone out |
+| "8 habits are the sweet spot", or any other number | We found [no study](evidence.md#how-many-at-once) that names one |
 | Motivational quotes | We know of no evidence for them, and they get old fast |
 | "One of several is enough", with tags and groups | We had built it, and it was too hard to explain. "Some fresh air" can be a walk or the balcony, so the idea is good. It may come back in a simpler form |
 | Recognising activities by sensor | A promise we could not keep. Counting how often a door moves is another matter, the puck need not know what it is |

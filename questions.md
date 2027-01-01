@@ -6,6 +6,7 @@ What we do not know yet, and what might help to find out.
 |---|---|---|
 | Does a separate device help people keep a habit longer than an app? | It is the reason HabitPuck exists, and [nobody has shown it](devices.md) | A proper study with two groups. We cannot do that alone |
 | Does noting a habit to avoid make it rarer? | You note it [when it happens](evidence.md#not-doing-something). That may help, or only keep the books | Compare a month with noting and one without. And try a second button for a temptation you resisted: does anyone press it? |
+| How many habits are too many? | Advice runs from one to eight, [studies do not say](evidence.md#how-many-at-once) | Count what people set up and what they still use after three months, if they share it |
 | How many reminders are too many? | A reminder you ignore teaches you to ignore reminders | Compare your own weeks with a cap of one and of four |
 | Do the 21 kinds fit? | They come from us, not from a study | Collect habits that people place under "Other" because nothing else fits |
 | Does the warm welcome after a break feel warm, or like being caught? | Tone decides | Ask people who came back after a week |

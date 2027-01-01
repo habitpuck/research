@@ -13,6 +13,7 @@ Nearly all of them have a list, a tick, a picture of past days and a reminder. H
 | [everyday](https://apps.apple.com/ng/app/id1394150432) | The chain breaks, unless you mark the day as skipped, e.g. when ill | A board of coloured days |
 | [Two Hearts](https://apps.apple.com/app/id6773257101) | You lose one of two hearts, the second miss in a row ends the streak | "Don't miss twice" as the whole idea |
 | [OpenHabitTracker](https://openhabittracker.net) | Nothing breaks, there are no streaks. It shows how overdue a habit is, as a percentage of its interval | Reads the exports of five other apps. Also has tasks and notes. Free, open source, no account |
+| [Consistently](https://www.reddit.com/r/Habits/comments/1y291gq/a_habit_tracker_that_puts_your_entire_life_into/) | Nothing breaks, there are only dots | Weeks, months or a whole life as dots, no account, imports from Loop and spreadsheets. According to its developer |
 | [Habitica](https://habitica.fandom.com/wiki/Death) | Your game character loses health, in a group quest the others can too | A pause mode for holidays |
 | [Beeminder](https://help.beeminder.com/article/70-what-is-beeminder) | You pay real money | Honest about being a tool for people who want that pressure |
 

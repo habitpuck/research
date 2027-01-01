@@ -1,6 +1,6 @@
 # Evidence
 
-What studies say about building habits, how sure we are, and what HabitPuck makes of it. Checked against the sources on 2026-12-31.
+What studies say about building habits, how sure we are, and what HabitPuck makes of it. Checked against the sources on 2026-12-31, *How many at once* on 2027-01-01.
 
 Two things to know first:
 
@@ -18,6 +18,7 @@ Two things to know first:
 | Seeing a broken streak lowers motivation | moderate | Streaks are optional and can be forgiving. A broken one is never shown |
 | A concrete "when X, then Y" plan helps | good in general, small for exercise | Every habit can have a cue |
 | Reminders help | moderate, best form unknown | Few, only when something is open |
+| A few changes at once do not get in each other's way | moderate for two or three, unknown for more | We suggest two or three to start with, without a limit |
 | Enjoying it now predicts sticking with it | moderate | Pleasant, instant feedback, no lectures |
 | An object in the room gets more attention than a screen | weak, one small study | A puck with a fixed place |
 | A phone nearby drains your mind | **contested** | Not used as an argument |
@@ -86,6 +87,14 @@ Most of the research above is about *starting* something. Stopping works differe
 
 **In HabitPuck:** a habit can be something to *avoid*. You note it on the puck when it happens, not at night that it did not. That is close to watching yourself in the moment, but it is not the same: the studies are about holding back, we only record. Whether it helps is an [open question](questions.md).
 
+## How many at once
+
+"One habit at a time" is common advice, and so are 3, 5 and 8. We found no study that names a best number.
+
+What there is speaks against one at a time. In an experiment with more than 1,400 people over two months, those who worked on two health behaviours got further than those who chose one, and neither suffered [26]. A review of 61 trials with chronically ill people found that programmes aiming at several behaviours at once, mostly three, helped with almost all of them. Smoking was the exception [27]. Nobody in these studies ticked off eight things a day, so they say nothing about long lists.
+
+**In HabitPuck:** we suggest two or three to start with, and call it what it is: common sense. There is no limit. That a page of the puck holds six has to do with the size of a finger.
+
 ## Why people stop tracking
 
 The main reasons former users of activity trackers gave were lost motivation and events that interrupted tracking. Doubts about accuracy and usefulness mattered too [19].
@@ -125,5 +134,7 @@ We also do not claim that HabitPuck makes habits form faster, that vibration is 
 23. Parry (2024). Does the mere presence of a smartphone impact cognitive performance? [Record](https://research.vu.nl/en/publications/does-the-mere-presence-of-a-smartphone-impact-cognitive-performan/)
 24. Böttger et al. (2023). Does the brain drain effect really exist? *Behavioral Sciences* 13(9). [doi:10.3390/bs13090751](https://doi.org/10.3390/bs13090751)
 25. Quinn et al. (2010). Can't control yourself? Monitor those bad habits. *Personality and Social Psychology Bulletin* 36(4). [doi:10.1177/0146167209360665](https://doi.org/10.1177/0146167209360665)
+26. Conner et al. (2022). Goal prioritization and behavior change. *Health Psychology* 41(5). [doi:10.1037/hea0001149](https://doi.org/10.1037/hea0001149). Read in a [summary](https://www.psychologytoday.com/us/blog/your-future-self/202205/another-way-moving-toward-your-health-goals)
+27. Effectiveness of interventions for changing more than one behavior at a time to manage chronic conditions (2024). *Annals of Behavioral Medicine* 58(6). [Article](https://pmc.ncbi.nlm.nih.gov/articles/PMC11112274)
 
 Most entries were checked against abstracts and summaries, not full texts. Corrections are welcome.
