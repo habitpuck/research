@@ -84,7 +84,7 @@ People take up goals more often at the start of a week, month or year [17]. But 
 
 Most of the research above is about *starting* something. Stopping works differently. In diary studies, people held back strong bad habits best by watching themselves closely in the moment, and an experiment supported this. For ordinary temptations that was not the best strategy [25]. The help is needed when the old cue shows up, not in the evening.
 
-**In HabitPuck:** no special support yet. "No sugar today" can be ticked off at night, which is honest record keeping but probably not much help in the moment. This is an [open question](questions.md).
+**In HabitPuck:** a habit can be something to *avoid*. You note it on the puck when it happens, not at night that it did not. That is close to watching yourself in the moment, but it is not the same: the studies are about holding back, we only record. Whether it helps is an [open question](questions.md).
 
 ## Why people stop tracking
 

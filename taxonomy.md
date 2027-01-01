@@ -6,7 +6,13 @@ The result, with all domains and kinds, is part of the [product documentation](h
 
 "Body, mind, social" sounds clear until you try it. A walk with a friend is two of them, meditation is hard to place, and flossing fits nowhere. One list of categories cannot answer questions that have nothing to do with each other.
 
-So we ask three separate questions: **what is it about, when does it happen, how do you do it?** The same habit can be *movement, three times a week after lunch, countdown*. No answer limits another. "Everything social is weekly" would be a prejudice, not a system.
+So we split a habit into three parts that do not depend on each other:
+
+- **Track:** what do you want to record, and how? *Movement, as time.*
+- **Target:** do you want something from it? *Three times a week after lunch, 20 minutes.*
+- **Remind:** should anybody say something? *At 13:00, "The sun is out!"*
+
+Only the first part is needed. None of them limits another. "Everything social is weekly" would be a prejudice, not a system.
 
 ## From the bottom up
 
@@ -16,12 +22,14 @@ That changed the first draft in several ways:
 
 | First idea | Now | Why |
 |---|---|---|
+| Three questions: what, when, how | Track, target, remind | The questions described a habit well, but they forced a rhythm on everything. Sometimes you only want to know how often something happens, and [recording alone already helps](evidence.md#recording-what-you-do) |
 | Six domains with subtypes below | Seven domains, and kinds that appear once you have chosen one | We tried a single list of twelve kinds in between. It saved a tap, but you had to scan pictures from every part of life to find yours. Only the kind is stored, so the two levels cannot contradict each other |
 | Emotion as a domain | Kept, with *mindful*, *reflect* and *gratitude* | It was part of Mind for a while. Meditating next to vocabulary felt wrong |
 | Hygiene somewhere under Body | *Health*, next to food and rest | Among the most ordinary habits, and it had no home |
-| A fixed time as a kind of frequency | A trigger, next to "whenever", "after" and "before" | "At 6:30" says when to start, not how often |
+| A fixed time as a kind of frequency, later as a trigger | Part of the reminder | "At 6:30" is when a clock should speak up. What really starts a habit is something you do anyway: "after breakfast" |
 | A trigger is required | Optional | The evidence is good but [not strong enough](evidence.md#cues-and-plans) to stop anyone from saving a habit |
-| "Hybrid" for unclear cases | One kind, plus tags | Two kinds would mean two colours and double counting |
+| "Hybrid" for unclear cases | One kind | Two kinds would mean two colours and double counting |
+| One "Other" for everything | An "Other" in every domain as well | Something for the body that fits none of our kinds is still something for the body |
 | Eight default habits, half of them exercises | An empty list, and a library to pick from | A default says who a product is for. Ours is for more people than that |
 
 ## Principles
@@ -33,7 +41,7 @@ That changed the first draft in several ways:
 
 ## Where it creaks
 
-- **Stopping something** does not fit. All three questions assume that there is a moment of doing. See [questions.md](questions.md).
-- **"Body" is large** with seven of 21 kinds. That mirrors what people track.
-- **"Other" exists.** Without it people would have to lie. If it fills up, a kind is missing.
+- **Stopping something** fits only halfway. There is no moment of doing that could be planned. So it is not a kind of its own but a target in the other direction: "at most once a month" instead of "once a day". What gets noted is the moment it happens.
+- **"Body" is large** with eight of 27 kinds. That mirrors what people track.
+- **"Other" exists, seven times.** Without it people would have to lie. If one fills up, a kind is missing.
 - **The kinds are ours.** They come from lists of habits we know, not from a study. Other cultures and lives may need others.

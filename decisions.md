@@ -16,11 +16,17 @@ What we decided while building HabitPuck, and why. **Based on** says how much is
 
 **Logging takes one tap.** *Evidence, good.* [Recording what you do](evidence.md#recording-what-you-do) is the best supported technique of all. Every extra step works against it.
 
+**You can count without wanting anything.** *Evidence, moderate.* A habit needs no goal. In phone-based activity programmes, [recording alone brought a clear gain](evidence.md#recording-what-you-do). And "how often do I open the fridge?" is a fair question on its own.
+
 **A target you missed does not count, but it is kept.** *Principle.* 40 of 60 seconds is not done, otherwise the target means nothing. The attempt stays in the log, because it shows where you are.
+
+**The puck asks whether you finished.** *Principle.* When the time is up, it cannot know whether you held the plank or only the clock did. So it asks, and a no is as easy to tap as a yes.
+
+**Numbers do not add up over the day.** *Principle.* 400 words and later 600 are not 1000 words in one go. You enter the number once, when you have reached it.
 
 **Goals per day, week or month.** *Practice.* Calling a friend is not a daily habit, and it does not have to pretend to be one.
 
-**One of several is enough.** *Principle.* "Some fresh air" can be a walk or ten minutes on the balcony. Groups make room for real days.
+**Some habits are there to be avoided.** *Principle, with indirect evidence.* You note them when they happen, not every evening that they did not. The puck says "Noted" and nothing else. What is known about that, and what is not: [evidence.md](evidence.md#not-doing-something).
 
 **The day ends at midnight.** *Principle.* Other trackers stretch the day into the night. We chose the rule nobody has to look up.
 
@@ -40,13 +46,15 @@ What we decided while building HabitPuck, and why. **Based on** says how much is
 
 **At a time you choose, only while the habit is open, with at most two repeats.** *Evidence, moderate.* That reminders help is fairly clear, [which form is best is not](evidence.md#reminders). The number of repeats is our choice.
 
+**In your own words.** *Principle.* You write what the puck says, or leave it empty. We do not know of a study that compares both, but nobody knows better than you what gets you up.
+
 **Instant, pleasant feedback.** *Principle, with indirect evidence.* What people enjoy, they keep doing. A vibration is [not the same as joy](evidence.md#immediate-rewards), so we call it good craft and nothing more.
 
 ## Data
 
 **You own the log.** *Principle.* Every entry stays in your home and can be exported at any time.
 
-**Charts are left to others.** *Principle.* Home Assistant, Grafana and spreadsheets are good at it. HabitPuck shows today.
+**The puck shows today, the web app the past.** *Principle.* First we wanted to leave all charts to other programs. But not everyone runs Home Assistant, and looking back is when a log pays off. So months, records and a review of the year belong in HabitPuck itself. They describe and never judge.
 
 ## What we left out
 
@@ -57,9 +65,10 @@ What we decided while building HabitPuck, and why. **Based on** says how much is
 | Stronger reminders after two missed days | No evidence, and pressure is what we want to avoid |
 | "Your longest streak was 23 days", right after it broke | Points at the loss. Fine in a look back at the year |
 | Points, levels, penalties, rankings | See [trackers.md](trackers.md#what-we-leave-out) |
-| A limit of eight habits | A hint does the same without locking anyone out |
+| A limit on the number of habits | A hint does the same without locking anyone out |
 | Motivational quotes | We know of no evidence for them, and they get old fast |
-| Recognising activities by sensor | A promise we could not keep |
+| "One of several is enough", with tags and groups | We had built it, and it was too hard to explain. "Some fresh air" can be a walk or the balcony, so the idea is good. It may come back in a simpler form |
+| Recognising activities by sensor | A promise we could not keep. Counting how often a door moves is another matter, the puck need not know what it is |
 
 ## Who it is for
 
