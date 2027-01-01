@@ -20,10 +20,10 @@ Nearly all of them have a list, a tick, a picture of past days and a reminder. H
 ## What we take
 
 - **Goals per week and month**, not only per day. Life is not daily.
-- **Forgiveness as a setting.** Several trackers ended up with some form of "one miss is fine, two are not". Our `pause` setting works the same way and matches [the study on streaks](evidence.md#streaks).
+- **A number that drops a little.** Several trackers ended up with some form of "one miss is fine, two are not". Loop needs no such rule, because its score only drops a little. Our habit level works in a similar way, but as a plain share of the target that anyone can check by counting.
 - **Timers next to ticks.** "Read for 15 minutes" and "drink a glass of water" need different screens.
 - **The rhythm you wanted next to the one you have.** "Every 3 days, really every 4" says more than a broken chain, and it blames nobody. OpenHabitTracker builds everything on that idea.
-- **Your data belongs to you.** Export from the start, as Loop does it, and reading what other trackers export, as OpenHabitTracker does.
+- **Your data belongs to you.** Export from the start, as Loop does it.
 - **Open source works.** Loop shows that a free tracker made by volunteers can last for years.
 
 ## What we leave out

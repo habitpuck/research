@@ -16,7 +16,7 @@ What we do not know yet, and what might help to find out.
 
 HabitPuck keeps every entry, and you can download the log as CSV. That is enough for small experiments with yourself:
 
-1. **Change one thing**, for example streaks on or off.
+1. **Change one thing**, for example a reminder on or off.
 2. **Decide before you start** what you will compare and for how long. Two weeks each is a minimum, four are better.
 3. **Go back and forth** if you can: on, off, on, off. Otherwise a holiday or the flu looks like a result.
 4. **Count days with the goal met**, not how motivated you felt.

@@ -38,7 +38,7 @@ What we decided while building HabitPuck, and why. **Based on** says how much is
 
 **The return gets the warmest welcome.** *Evidence, moderate.* In the largest field experiment on the topic, a small reward for coming back after a miss did best.
 
-**Streaks are optional, for each habit.** *Evidence, moderate.* They motivate while they last and [hurt when they break](evidence.md#streaks). You can switch them off, let them pause for a day, or keep them strict. We suggest *pause*. A broken streak is never announced.
+**A percentage instead of streaks.** *Principle, with moderate evidence against broken streaks.* Streaks motivate while they last and [hurt when they break](evidence.md#streaks). They also make no sense for anything that is not daily. So HabitPuck shows how much of a habit something is, from 0 to 100%. For something you want to stop, the same number should fall. We do not say from which percentage on it *is* a habit, because no study we know does.
 
 **Any day is a good day to return.** *Evidence, moderate.* Mondays help people start, but waiting for one turns a missed day into a missed week. So the welcome does not depend on the calendar.
 
@@ -60,7 +60,7 @@ What we decided while building HabitPuck, and why. **Based on** says how much is
 
 **The puck shows today, the web app the past.** *Principle.* First we wanted to leave all charts to other programs. But not everyone runs Home Assistant, and looking back is when a log pays off. So months, records and a review of the year belong in HabitPuck itself. They describe and never judge.
 
-**What you did stays, whatever you change.** *Principle.* A new goal applies from now on. Earlier days are judged by the goal they had.
+**What you did stays, whatever you change.** *Principle.* A set that reached its target stays done. How often it should happen is a matter of today: the past is read with the habit as it is now.
 
 **Never how much time is left.** *Principle.* Some trackers show a whole life as dots. That drives some people and [frightens others](voices.md). We look back at what was done, and only when asked.
 
@@ -71,7 +71,7 @@ What we decided while building HabitPuck, and why. **Based on** says how much is
 | "66 days to a habit" | The famous figure is the median of 39 people. The [range](evidence.md#how-long-it-takes) runs from days to almost a year |
 | "Your phone drains your brain" | The study is famous, [replications disagree](evidence.md#what-we-do-not-claim) |
 | Stronger reminders after two missed days | No evidence, and pressure is what we want to avoid |
-| "Your longest streak was 23 days", right after it broke | Points at the loss. Fine in a look back at the year |
+| Streaks, also as "your longest one was 23 days" | Point at the loss, and say nothing about a habit for every third day |
 | Points, levels, penalties, rankings | See [trackers.md](trackers.md#what-we-leave-out) |
 | A limit on the number of habits | A hint does the same without locking anyone out |
 | "8 habits are the sweet spot", or any other number | We found [no study](evidence.md#how-many-at-once) that names one |

@@ -21,7 +21,7 @@ Why HabitPuck works the way it does.
 1. **Writing down what you do helps you do it.** This is the best supported idea of all, so logging has to be effortless.
 2. **One missed day is no problem. Coming back is what counts.** HabitPuck never scolds, and it treats the return as the moment that matters.
 3. **Habits take months, and it varies enormously.** We promise no number of days.
-4. **Streaks motivate until they break.** They are optional, can forgive a day, and a broken one is not shown.
+4. **Streaks motivate until they break.** So we do without them and show how much of a habit something is, in percent. One missed day costs a little, not everything.
 5. **A plan tied to something you already do helps a little and costs one sentence.**
 6. **A separate device is a design choice, not a proven advantage.** One small study found that people look at an object more often than at a screen. Nobody has shown that it makes habits stick.
 

@@ -15,7 +15,7 @@ Two things to know first:
 | Habits take months, and it varies hugely | good | No "21 days" or "66 days" countdown |
 | One missed day does no measurable harm | moderate | A miss is shown neutrally |
 | Coming back after a miss is the moment to support | moderate | The first completion after a miss gets the warmest feedback |
-| Seeing a broken streak lowers motivation | moderate | Streaks are optional and can be forgiving. A broken one is never shown |
+| Seeing a broken streak lowers motivation | moderate | No streaks. A percentage drops a little instead |
 | A concrete "when X, then Y" plan helps | good in general, small for exercise | Every habit can have a cue |
 | Reminders help | moderate, best form unknown | Few, only when something is open |
 | A few changes at once do not get in each other's way | moderate for two or three, unknown for more | We suggest two or three to start with, without a limit |
@@ -51,7 +51,7 @@ The largest field experiment on the topic followed more than 60,000 gym members 
 
 Seven studies compared logs that highlight an intact streak with logs that highlight a broken one. People were more likely to continue when they saw an intact streak. What counted was how the log *presented* the past, not what had happened. The harm was smaller when a broken streak could be repaired, and larger when people blamed themselves for the break [7].
 
-**In HabitPuck:** a streak is shown while it is alive. When it ends, the number disappears instead of dropping to zero in public. "Your longest streak was 23 days" belongs in a look back, not on the screen the morning after. Streaks can be switched off altogether. Whoever keeps them chooses whether one missed day pauses the streak or ends it. Pausing is the default we suggest.
+**In HabitPuck:** there are no streaks. We had them and planned a forgiving version, then took them out: days in a row say nothing about something you do every three days, and the part of them that motivates comes with the part that hurts. Instead there is a *habit level*, the share of your target you reached in the last weeks. **That it motivates better is not shown.** We know of no study that compares the two, and giving up intact streaks may cost something.
 
 ## Cues and plans
 
