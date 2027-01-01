@@ -20,7 +20,7 @@ What we decided while building HabitPuck, and why. **Based on** says how much is
 
 **You can count without wanting anything.** *Evidence, moderate.* A habit needs no goal. In phone-based activity programmes, [recording alone brought a clear gain](evidence.md#recording-what-you-do). And "how often do I open the fridge?" is a fair question on its own.
 
-**A target you missed does not count, but it is kept.** *Principle.* 40 of 60 seconds is not done, otherwise the target means nothing. The attempt stays in the log, because it shows where you are.
+**A target you missed does not count, but it is kept.** *Principle.* 40 of 60 seconds is not done, otherwise the target means nothing. But it is not nothing either, so we call it an attempt. It stays in the log and in the calendar, and a second number can show what it would be if every attempt counted.
 
 **The puck asks whether you finished.** *Principle.* When the time is up, it cannot know whether you held the plank or only the clock did. So it asks, and a no is as easy to tap as a yes.
 
@@ -58,7 +58,9 @@ What we decided while building HabitPuck, and why. **Based on** says how much is
 
 **You own the log.** *Principle.* Every entry stays in your home and can be exported at any time.
 
-**The puck shows today, the web app the past.** *Principle.* First we wanted to leave all charts to other programs. But not everyone runs Home Assistant, and looking back is when a log pays off. So months, records and a review of the year belong in HabitPuck itself. They describe and never judge.
+**Two habits next to each other, but no cause.** *Principle.* You can lay other habits over a calendar and see how often they come together. That is counting. Whether one leads to the other, nobody can tell from it, and the page says so.
+
+**The puck shows today, the web app the past.** *Principle.* First we wanted to leave all charts to other programs. But not everyone runs Home Assistant, and looking back is when a log pays off. So calendars, months and a review of the year belong in HabitPuck itself. They describe and never judge.
 
 **What you did stays, whatever you change.** *Principle.* A set that reached its target stays done. How often it should happen is a matter of today: the past is read with the habit as it is now.
 
@@ -73,7 +75,8 @@ What we decided while building HabitPuck, and why. **Based on** says how much is
 | Stronger reminders after two missed days | No evidence, and pressure is what we want to avoid |
 | Streaks, also as "your longest one was 23 days" | Point at the loss, and say nothing about a habit for every third day |
 | Points, levels, penalties, rankings | See [trackers.md](trackers.md#what-we-leave-out) |
-| A limit on the number of habits | A hint does the same without locking anyone out |
+| A limit on the number of habits, or a hint that there are too many | Nobody asked for that advice, and [no study](evidence.md#how-many-at-once) says where too many begins |
+| Importing the log of another tracker | HabitPuck is where a log begins. Data flows out of it, not in |
 | "8 habits are the sweet spot", or any other number | We found [no study](evidence.md#how-many-at-once) that names one |
 | Motivational quotes | We know of no evidence for them, and they get old fast |
 | "One of several is enough", with tags and groups | We had built it, and it was too hard to explain. "Some fresh air" can be a walk or the balcony, so the idea is good. It may come back in a simpler form |

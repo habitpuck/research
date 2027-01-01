@@ -13,11 +13,11 @@ Three discussions on Reddit, read on 2027-01-01. They show what annoys and pleas
 | What was said | What we make of it |
 |---|---|
 | The best trackers fit around the day. The worst need a routine of their own | This is the best sentence in all three. Once it is set up, HabitPuck must not ask to be looked after: no inbox, no feed, nothing that piles up |
-| Flexibility weighs most, because days do not go to plan. Changing the days of a habit without losing its history is advertised as a feature | What you did stays, whatever you change. Every day is judged by the goal it had then |
+| Flexibility weighs most, because days do not go to plan. Changing the days of a habit without losing its history is advertised as a feature | What you did stays, whatever you change. Only how often it should happen is read with the habit of today, [also for the past](decisions.md#data) |
 | A grid with many cells invites ticking a whole row by accident | A calendar is there to look at. Whoever wants to correct a day opens it first |
 | Dots for a whole life push some people and frighten others | We show what happened, never how much time is left. A look back at a year is there for those who open it |
 | Dark mode behind a paywall angers people whose eyes need it | It is not decoration. Our web app has none so far, and it should |
-| Bringing the history along from another tracker or a spreadsheet is a selling point | Nobody likes to start from zero. That speaks for an import |
+| Bringing the history along from another tracker or a spreadsheet is a selling point | Nobody likes to start from zero, that is true. We still leave it out: HabitPuck is where a log begins, and [data only flows out of it](https://github.com/habitpuck/habitpuck/blob/main/docs/what-is-habitpuck.md) |
 | No account and data that stays at home are recommended by users, unasked | HabitPuck works that way anyway |
 | "Most of these are software engineers promoting their apps" | Fair. Whenever we write about HabitPuck somewhere, we say that it is ours |
 
