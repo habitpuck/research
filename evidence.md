@@ -102,6 +102,8 @@ People take up goals more often at the start of a week, month or year [17], and 
 
 Life events work like landmarks: after a move, a behaviour change intervention reached more people, because the move had disturbed old habits and something new could settle [31].
 
+The oldest observation of this kind comes from the military. About one in five US soldiers in Vietnam showed signs of heroin dependence, yet only about one in a hundred was dependent again in the first year back home, although one in ten tried the drug [42]. The cues of the old context, the place, the people, the boredom, were gone, and the habit went with them. A later review warns against reading the case as an experiment: few of the men injected, most had used the drug for less than a year, and those who had used opiates before the war relapsed more often [43]. The case still shaped the idea that context, not willpower alone, holds a habit.
+
 **In HabitPuck:** new weeks and months simply begin. Nothing you achieved is wiped. A puck that has just arrived on a shelf is such a moment: the first weeks with it are the best ones to start.
 
 ## Not doing something
@@ -193,5 +195,7 @@ We also do not claim that HabitPuck makes habits form faster, that vibration is 
 39. Urban active transportation behaviour is sensitive to the fresh start effect (2025). [Paper](https://www.researchgate.net/publication/386474686_Urban_Active_Transportation_Behaviour_is_Sensitive_to_the_Fresh_Start_Effect_Triangulating_observational_evidence_from_real_world_data)
 40. Keppel et al. (2025). Situated Artifacts Amplify Engagement in Physical Activity. *DIS '25*. [PDF](https://sven-mayer.com/wp-content/uploads/2026/03/keppel2025situated.pdf)
 41. Wannamaker, Kollannur, Dörk & Willett (2021). I/O Bits: User-Driven, Situated, and Dedicated Self-Tracking. *DIS 2021*. [Record](https://uclab.fh-potsdam.de/publications/io-bits-user-driven-situated-and-dedicated-self)
+42. Robins, Davis & Goodwin (1974). How permanent was Vietnam drug addiction? *American Journal of Public Health* 64(12 Suppl). [PDF](https://ajph.aphapublications.org/doi/pdf/10.2105/AJPH.64.12_Suppl.38)
+43. Hall (2017). Lee Robins' studies of heroin use among US Vietnam veterans. *Addiction* 112(1). [PubMed](https://pubmed.ncbi.nlm.nih.gov/27650054/)
 
 Most entries were checked against abstracts and summaries, not full texts. Corrections are welcome.

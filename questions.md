@@ -28,7 +28,7 @@ If you share your results, include what did not work. That is what is missing ev
 
 ## To read
 
-Leads from the scan of 2027-01-02, kept here until they are read. What held up is in [evidence.md](evidence.md) already.
+Leads from the scans of 2027-01-02, kept here until they are read. What held up is in [evidence.md](evidence.md) already.
 
 | Lead | What it is | Status |
 |---|---|---|
@@ -37,3 +37,5 @@ Leads from the scan of 2027-01-02, kept here until they are read. What held up i
 | Habit formation in the lab (*Cognitive, Affective, & Behavioral Neuroscience*, 2025) [Article](https://link.springer.com/article/10.3758/s13415-025-01300-5) | Motor sequence learning as a model of how actions become automatic. Far from products, listed so the field is complete | not read in full |
 | Glanceable smartwatch feedback (*JMIR mHealth*, 2026) [Article](https://mhealth.jmir.org/2026/1/e81972) and the glanceable design space (UbiComp 2016) [Paper](https://dl.acm.org/doi/abs/10.1145/2971648.2971754) | How to design information that can be taken in at a glance, for the puck's face | partly read |
 | Fresh starts in city cycling (2025) [Paper](https://www.researchgate.net/publication/386474686_Urban_Active_Transportation_Behaviour_is_Sensitive_to_the_Fresh_Start_Effect_Triangulating_observational_evidence_from_real_world_data) | More cycling after temporal landmarks, from observation data | cited in [evidence.md](evidence.md), not read in full |
+| Automaticity and military training (US Army Research Institute) [PDF](https://apps.dtic.mil/sti/tr/pdf/ADA402420.pdf) | A military research review: automaticity grows from consistent rules and much practice, and complex tasks resist it. About drills, not health habits | not read in full |
+| Routines and habits in small units (*The Context of Military Environments*, National Academies) [Chapter](https://www.nationalacademies.org/read/18825/chapter/5) | A research agenda: habits as repeated, automatic, context-bound and hard to change, and how training systems could use that | not read in full |
