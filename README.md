@@ -16,6 +16,7 @@ Why HabitPuck works the way it does.
 | [taxonomy.md](taxonomy.md) | What kinds of habits are there, and why do we sort them this way? |
 | [questions.md](questions.md) | What do we not know, and how could we find out? |
 | [pillars.md](pillars.md) | How do we sort what we find: build and break, track and review |
+| [horizon.md](horizon.md) | What is out there that we have not read yet: leads, updates and gaps |
 
 ## The short version
 
