@@ -48,4 +48,4 @@ If it serves no pillar, it does not get collected, or it gets a line under what 
 | Review | Insights (as the name of a feature) | The app lays out the log, the user draws the conclusions |
 | Track | Monitoring | In the literature, self-monitoring means recording |
 | Habits to avoid | Bad habits | Tracked like any other habit, without a verdict |
-| Habiton | Set, entry, action, rep | The smallest unit of a habit, wanted or not: one of water, one of writing, one of swearing. An attempt keeps its job as a habiton below its target. The API keeps `set`, the code keeps `session` |
+| Habiton | Set, entry, action, rep | The smallest unit of a habit, wanted or not: one of water, one of writing, one of swearing. An attempt keeps its job as a habiton below its target. API, code and database say it as well, see the [data contract](https://github.com/habitpuck/habitpuck/blob/main/contract/data.md) |
