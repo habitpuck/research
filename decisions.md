@@ -4,7 +4,7 @@ What we decided while building HabitPuck, and why. **Based on** says how much is
 
 ## The object
 
-**A device instead of an app.** *Principle, weak evidence.* It is always visible, does one thing and has a place. We do not claim that it works better than an app, because [nobody has shown that](devices.md).
+**A device instead of an app.** *Principle, weak evidence.* It is always visible, does one thing and has a place. We do not claim that it works better than an app, because [nobody has shown that](evidence.md#physical-devices).
 
 **Set up in the browser, use on the puck.** *Principle.* Typing on a round display is no fun. Everything you do once happens on a large screen, everything you do daily takes one tap.
 

@@ -20,7 +20,7 @@ flowchart LR
 
 | Pillar | The question it answers | What HabitPuck does | Where the evidence lives |
 |---|---|---|---|
-| **Track** | What did I do? | Effortless logging on the puck, offline first | [evidence.md](evidence.md): recording, how long it takes, missing a day, why people stop; [devices.md](devices.md) |
+| **Track** | What did I do? | Effortless logging on the puck, offline first | [evidence.md](evidence.md): recording, how long it takes, missing a day, why people stop; [physical devices](evidence.md#physical-devices) |
 | **Review** | What does my own log show? | Patterns made visible, described, never explained | [evidence.md](evidence.md): streaks and levels, fresh starts; the [rules for numbers](https://github.com/habitpuck/habitpuck/blob/main/docs/planning/looking-back.md#rules-for-numbers) in the code repo |
 | **Build** | How do I keep it up? | Targets, cues, reminders, a warm return | [evidence.md](evidence.md): cues and plans, reminders, immediate rewards, how many at once |
 | **Break** | How do I do it less? | Habits to avoid, noted in the moment, days without | [evidence.md](evidence.md): not doing something; habit reversal training |

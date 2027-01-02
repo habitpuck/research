@@ -17,6 +17,19 @@ Nearly all of them have a list, a tick, a picture of past days and a reminder. H
 | [Habitica](https://habitica.fandom.com/wiki/Death) | Your game character loses health, in a group quest the others can too | A pause mode for holidays |
 | [Beeminder](https://help.beeminder.com/article/70-what-is-beeminder) | You pay real money | Honest about being a tool for people who want that pressure |
 
+## Physical trackers
+
+HabitPuck is not the first habit tracker you can touch. These are the best known objects, based on their own descriptions.
+
+| Device | Idea | What we take from it |
+|---|---|---|
+| [Every Day Calendar](https://techcrunch.com/2018/10/23/simone-giertz-the-queen-of-shitty-robots-just-launched-a-kickstarter/), Simone Giertz, 2018 | A wall calendar with a touch light for every day of the year, for a single habit. The design is open source, and the crowdfunding passed its goal of $35,000 many times over | People want something to touch. Visible progress is the product |
+| [MOTI](https://fastcompany.com/3043755/this-cute-little-robot-is-designed-to-help-you-form-any-habit), 2015 | A little robot with one button that is happy when you press it, and may look sad when you slip | Testers got attached to a character. We take the smile and leave out the guilt |
+| [Talli](https://www.engadget.com/the-talli-baby-tracker-is-a-one-touch-system-for-logging-kids-activities-130022927.html) | Buttons on the wall for logging a baby's day | A reviewer found that tapping a button and walking away made her more consistent, and that a second device is one more thing that can fail |
+| [MagTag goal tracker](https://learn.adafruit.com/no-code-magtag-every-day-goal-tracker/overview), Adafruit | Three habits on an e-paper board, built without code | Three habits can be enough |
+
+None of them published data on whether people kept their habits. The studies behind objects like these are in [evidence.md](evidence.md#physical-devices).
+
 ## What we take
 
 - **Goals per week and month**, not only per day. Life is not daily.

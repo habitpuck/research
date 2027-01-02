@@ -4,7 +4,7 @@ What studies say about building habits, how sure we are, and what HabitPuck make
 
 Two things to know first:
 
-- **Nobody has tested a habit tracker like this one.** Most studies below look at apps, gym programmes, pedometers and pen-and-paper plans. Applying them to a puck on a shelf is an educated guess. The few studies of physical objects are in [devices.md](devices.md).
+- **Nobody has tested a habit tracker like this one.** Most studies below look at apps, gym programmes, pedometers and pen-and-paper plans. Applying them to a puck on a shelf is an educated guess. The studies of physical objects are in their own section, *Physical devices*, below.
 - **Effects are small to moderate, and many fade.** HabitPuck can make a good intention easier to keep. It does not create one, and it is not medical advice.
 
 ## Summary
@@ -126,9 +126,27 @@ The main reasons former users of activity trackers gave were lost motivation and
 
 **In HabitPuck:** little effort per entry, picking up again without friction, and your data stays yours.
 
+## Physical devices
+
+HabitPuck is an object, not an app. This is what studies say about that, and it is not much.
+
+**A shoe that shows your activity (2025).** 24 people lived with a fitness tracker for nine weeks: three weeks alone, three weeks with a real sports shoe whose LED strip showed the day's progress, three weeks with the same shoe drawn on a tablet in a picture frame. They looked at the real shoe more often than at the picture and rated it as more motivating. Couples talked about it. **But they did not move measurably more** with one than with the other. The authors point to the small group and the changing weather [40].
+
+**I/O Bits (2021).** Researchers built small battery-powered trackers with an e-paper display and simple buttons, each for one kind of activity and placed where that activity happens. Participants made their own and used them. The paper argues that a tracker with a place of its own avoids two problems of phones: competing with everything else on the screen, and too many steps for one entry [41]. We only read the abstract and introduction.
+
+| Claim | Support |
+|---|---|
+| An object in the room is looked at more often than a screen | weak, one small study |
+| It can start conversations | weak, interviews |
+| It lowers the effort of logging | plausible, argued but not measured |
+| It makes people do more | **not shown** |
+| It makes habits form faster | **nobody has looked** |
+
+**In HabitPuck:** the puck belongs where the habit happens or where you pass by every day. It does one job, its face smiles and never looks sad, and it keeps counting without Wi-Fi or server, because one more device must not mean one more thing that breaks.
+
 ## What we do not claim
 
-**"Your phone drains your brain."** A well-known 2017 study reported that the mere presence of a smartphone reduces cognitive capacity [20]. A direct replication found no effect [21]. One meta-analysis found no overall effect [22], another a small one limited to working memory [23], a third a small negative effect that also includes phone *use* [24]. None of them measured habits. The honest argument for a separate device is simpler: it is always visible, does one thing, and has nothing else on it. What little is known about that is in [devices.md](devices.md).
+**"Your phone drains your brain."** A well-known 2017 study reported that the mere presence of a smartphone reduces cognitive capacity [20]. A direct replication found no effect [21]. One meta-analysis found no overall effect [22], another a small one limited to working memory [23], a third a small negative effect that also includes phone *use* [24]. None of them measured habits. The honest argument for a separate device is simpler: it is always visible, does one thing, and has nothing else on it. What little is known about that is in the section *Physical devices* above.
 
 We also do not claim that HabitPuck makes habits form faster, that vibration is a reward in the scientific sense, that a dedicated device beats an app, or that the review draws conclusions for you: it lays out the log, the insights are yours.
 
@@ -173,5 +191,7 @@ We also do not claim that HabitPuck makes habits form faster, that vibration is 
 37. Evaluating the effectiveness of gamification on physical activity (2022). *Journal of Medical Internet Research* 24(1). [Article](https://www.jmir.org/2022/1/e26779)
 38. Effect of digital health applications with or without gamification on physical activity and cardiometabolic risk factors (2024). *eClinicalMedicine*. [PubMed](https://pubmed.ncbi.nlm.nih.gov/39764571/)
 39. Urban active transportation behaviour is sensitive to the fresh start effect (2025). [Paper](https://www.researchgate.net/publication/386474686_Urban_Active_Transportation_Behaviour_is_Sensitive_to_the_Fresh_Start_Effect_Triangulating_observational_evidence_from_real_world_data)
+40. Keppel et al. (2025). Situated Artifacts Amplify Engagement in Physical Activity. *DIS '25*. [PDF](https://sven-mayer.com/wp-content/uploads/2026/03/keppel2025situated.pdf)
+41. Wannamaker, Kollannur, Dörk & Willett (2021). I/O Bits: User-Driven, Situated, and Dedicated Self-Tracking. *DIS 2021*. [Record](https://uclab.fh-potsdam.de/publications/io-bits-user-driven-situated-and-dedicated-self)
 
 Most entries were checked against abstracts and summaries, not full texts. Corrections are welcome.

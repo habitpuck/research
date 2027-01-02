@@ -9,8 +9,7 @@ Why HabitPuck works the way it does.
 | File | Answers |
 |---|---|
 | [evidence.md](evidence.md) | What do studies say about building habits, and how sure is it? |
-| [devices.md](devices.md) | What is known about physical trackers? |
-| [trackers.md](trackers.md) | How do other habit trackers work, and what can we learn from them? |
+| [trackers.md](trackers.md) | How do other habit trackers work, apps and physical ones, and what can we learn from them? |
 | [voices.md](voices.md) | What do people say about trackers, and what of it do we take seriously? |
 | [decisions.md](decisions.md) | What did we decide, and why? What did we leave out? |
 | [taxonomy.md](taxonomy.md) | What kinds of habits are there, and why do we sort them this way? |
