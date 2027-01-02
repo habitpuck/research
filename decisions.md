@@ -18,7 +18,7 @@ What we decided while building HabitPuck, and why. **Based on** says how much is
 
 **Logging takes one tap.** *Evidence, good.* [Recording what you do](evidence.md#recording-what-you-do) is the best supported technique of all. Every extra step works against it.
 
-**One execution of a habit is a habiton.** *Principle.* The word had drifted: the API said *set*, the log said *attempt*, the setup said *entry*. One word for the smallest unit of a habit has to fit a dead hang, a glass of water and a noted swear alike, so it became a coinage: as the photon is to light, the habiton is to a habit. An attempt keeps its job as a habiton below its target. The API keeps *set* as its field name, the rest of the product says habiton. Naming rules: [pillars.md](pillars.md).
+**One execution of a habit is a habiton.** *Principle.* The word had drifted: the API said *set*, the code said *session*, the log said *attempt*, the setup said *entry*. One word for the smallest unit of a habit has to fit a dead hang, a glass of water and a noted swear alike, so it became a coinage: as the photon is to light, the habiton is to a habit. An attempt keeps its job as a habiton below its target. The API keeps *set* and the code keeps *session*, the rest of the product says habiton. Naming rules: [pillars.md](pillars.md).
 
 **You can count without wanting anything.** *Evidence, moderate.* A habit needs no goal. In phone-based activity programmes, [recording alone brought a clear gain](evidence.md#recording-what-you-do). And "how often do I open the fridge?" is a fair question on its own.
 
