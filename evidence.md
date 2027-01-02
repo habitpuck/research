@@ -1,6 +1,6 @@
 # Evidence
 
-What studies say about building habits, how sure we are, and what HabitPuck makes of it. Checked against the sources on 2026-12-31, *How many at once* on 2027-01-01, and widened with a scan of the wider field on 2027-01-02. How we sort what we find is in [pillars.md](pillars.md).
+What studies say about building habits, how sure we are, and what HabitPuck makes of it. Checked against the sources on 2026-12-31, *How many at once* on 2027-01-01, and widened with a scan of the wider field and the Theory of planned behaviour on 2027-01-02. How we sort what we find is in [pillars.md](pillars.md).
 
 Two things to know first:
 
@@ -37,6 +37,8 @@ A 2024 review of 41 digital habit studies lists self-monitoring, goal setting an
 ## Deciding is not doing
 
 People regularly do not do what they intend to do, and the gap between intention and behaviour is one of the best replicated findings of health psychology [29]. For exercise it is especially wide. Working on motivation alone therefore reaches little, while working on how behaviour is recorded and supported reaches more.
+
+The model behind much of this research is the Theory of planned behaviour: attitude, subjective norms and perceived control form an intention, and the intention sits right before the behaviour [44]. Across 185 studies the model explained 39% of the differences in intentions, but only 27% of the differences in behaviour [45]. Two details matter for us. When behaviour was measured objectively instead of asked, only 21% remained, so part of the usual 27% is how kindly people report themselves. And what somebody had done before predicted further behaviour even with the whole model on the table [45]. Causally it is the same picture: interventions that changed intentions by d = 0.66 changed behaviour by d = 0.36 [46]. Intention is the best single predictor there is, and it is still not the behaviour.
 
 **In HabitPuck:** tracking is the first product. Targets and reminders come after it, and just tracking is a complete use.
 
@@ -199,4 +201,7 @@ We also do not claim that HabitPuck makes habits form faster, that vibration is 
 43. Hall & Weier (2017). Lee Robins' studies of heroin use among US Vietnam veterans. *Addiction* 112(1). [PubMed](https://pubmed.ncbi.nlm.nih.gov/27650054/)
 44. Robins. Vietnam: Follow-up study. Her own summary in an encyclopedia. [Entry](https://encyclopedia.com/education/encyclopedias-almanacs-transcripts-and-maps/vietnam-follow-study)
 
+44. Ajzen (1991). The theory of planned behavior. *Organizational Behavior and Human Decision Processes* 50(2). [doi:10.1006/obhd.1991.1347](https://doi.org/10.1006/obhd.1991.1347)
+45. Armitage & Conner (2001). Efficacy of the Theory of Planned Behaviour: A meta-analytic review. *British Journal of Social Psychology* 40(4). [PubMed](https://pubmed.ncbi.nlm.nih.gov/11795063/)
+46. Webb & Sheeran (2006). Does changing behavioral intentions engender behavior change? A meta-analysis of the experimental evidence. *Psychological Bulletin* 132(2). [PubMed](https://pubmed.ncbi.nlm.nih.gov/16536643/)
 Most entries were checked against abstracts and summaries, not full texts. Corrections are welcome.
