@@ -2,7 +2,7 @@
 
 This repo collects the reasons behind HabitPuck: what studies say, what other trackers do, what people say about them, and what we decided. It is text only: no code, no build, no tests.
 
-**Research serves the product.** The [mission of the product](https://github.com/habitpuck/habitpuck/blob/main/docs/what-is-habitpuck.md) stands above everything here, above all its test for every idea. What we collect must serve one of the [four pillars](pillars.md): build or break habits are the goals, track and review are the ways. If it serves none, it does not get collected. The maintainer decided on the pillars, so do not change them unless he asks for it.
+**Research serves the product.** The [mission of the product](https://github.com/habitpuck/habitpuck/blob/main/docs/what-is-habitpuck.md) stands above everything here, above all its test for every idea. What we collect must serve one of the [four pillars](pillars.md): build or break habits are the goals, track and review are the ways. HabitPuck is first of all a helper for tracking, so that pillar comes first when there is a choice. If it serves none, it does not get collected. The maintainer decided on the pillars, so do not change them unless he asks for it.
 
 ## Read before you start
 
