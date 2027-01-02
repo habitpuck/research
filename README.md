@@ -15,7 +15,7 @@ Why HabitPuck works the way it does.
 | [decisions.md](decisions.md) | What did we decide, and why? What did we leave out? |
 | [taxonomy.md](taxonomy.md) | What kinds of habits are there, and why do we sort them this way? |
 | [questions.md](questions.md) | What do we not know, and how could we find out? |
-| [horizon.md](horizon.md) | What is out there that we have not read yet: leads, updates and gaps |
+| [pillars.md](pillars.md) | How do we sort what we find: build and break, track and review |
 
 ## The short version
 
@@ -31,6 +31,7 @@ Why HabitPuck works the way it does.
 - **Confidence** is our own judgement: *good* means several independent studies or a meta-analysis, *moderate* means solid studies with limits, *weak* means little or indirect evidence, *contested* means that studies disagree.
 - We separate what a study found from what we make of it. The second part starts with **In HabitPuck**.
 - Where a design choice has no evidence behind it, we say so.
+- Everything we collect must serve one of the [four pillars](pillars.md). If it serves none, it does not get collected.
 
 ## Limits
 
@@ -40,7 +41,7 @@ HabitPuck is not a medical product, and nothing here is medical advice.
 
 ## Contribute
 
-Corrections are the most welcome contribution, above all \"this study does not say that\". Open an issue with the source. New claims need a source that others can open.
+Corrections are the most welcome contribution, above all "this study does not say that". Open an issue with the source. New claims need a source that others can open.
 
 ## License
 
