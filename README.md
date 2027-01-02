@@ -15,6 +15,7 @@ Why HabitPuck works the way it does.
 | [decisions.md](decisions.md) | What did we decide, and why? What did we leave out? |
 | [taxonomy.md](taxonomy.md) | What kinds of habits are there, and why do we sort them this way? |
 | [questions.md](questions.md) | What do we not know, and how could we find out? |
+| [horizon.md](horizon.md) | What is out there that we have not read yet: leads, updates and gaps |
 
 ## The short version
 
@@ -39,7 +40,7 @@ HabitPuck is not a medical product, and nothing here is medical advice.
 
 ## Contribute
 
-Corrections are the most welcome contribution, above all "this study does not say that". Open an issue with the source. New claims need a source that others can open.
+Corrections are the most welcome contribution, above all \"this study does not say that\". Open an issue with the source. New claims need a source that others can open.
 
 ## License
 
