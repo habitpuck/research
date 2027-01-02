@@ -2,6 +2,8 @@
 
 What is out there that we have not looked at yet. A scan of the wider field around [evidence.md](evidence.md), made on 2027-01-02. Not a verdict and not a systematic review: every entry is a lead with a source. What holds up can move into [evidence.md](evidence.md), what does not belongs in "What we do not claim" there.
 
+**Update 2027-01-02:** the cornerstone studies, the updates and the broader reviews below are now part of [evidence.md](evidence.md). The leads in the last section are still to read.
+
 ## Cornerstone studies we do not cite yet
 
 | Study | What it says | Why we care |

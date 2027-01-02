@@ -1,6 +1,6 @@
 # Evidence
 
-What studies say about building habits, how sure we are, and what HabitPuck makes of it. Checked against the sources on 2026-12-31, *How many at once* on 2027-01-01.
+What studies say about building habits, how sure we are, and what HabitPuck makes of it. Checked against the sources on 2026-12-31, *How many at once* on 2027-01-01, and widened with the [horizon scan](horizon.md) on 2027-01-02. How we sort what we find is in [pillars.md](pillars.md).
 
 Two things to know first:
 
@@ -12,14 +12,17 @@ Two things to know first:
 | Finding | Confidence | What HabitPuck does with it |
 |---|---|---|
 | Recording what you do helps you do it | good | Logging a set is the core of the product |
+| Intentions alone do not make behaviour | good | Tracking first, targets and reminders later |
 | Habits take months, and it varies hugely | good | No "21 days" or "66 days" countdown |
 | One missed day does no measurable harm | moderate | A miss is shown neutrally |
 | Coming back after a miss is the moment to support | moderate | The first completion after a miss gets the warmest feedback |
 | Seeing a broken streak lowers motivation | moderate | No streaks. A percentage drops a little instead |
 | A concrete "when X, then Y" plan helps | good in general, small for exercise | Every habit can have a cue |
+| Much of the day is repetition in a stable context | moderate | A fixed place for the puck, a stable cue |
 | Reminders help | moderate, best form unknown | Few, only when something is open |
 | A few changes at once do not get in each other's way | moderate for two or three, unknown for more | We suggest two or three to start with, without a limit |
 | Enjoying it now predicts sticking with it | moderate | Pleasant, instant feedback, no lectures |
+| Gamified programmes move activity a little, and it fades | moderate | No points, badges or leagues |
 | An object in the room gets more attention than a screen | weak, one small study | A puck with a fixed place |
 | A phone nearby drains your mind | **contested** | Not used as an argument |
 
@@ -31,11 +34,19 @@ A 2024 review of 41 digital habit studies lists self-monitoring, goal setting an
 
 **In HabitPuck:** one tap or one button to log. Goals are optional per habit.
 
+## Deciding is not doing
+
+People regularly do not do what they intend to do, and the gap between intention and behaviour is one of the best replicated findings of health psychology [29]. For exercise it is especially wide. Working on motivation alone therefore reaches little, while working on how behaviour is recorded and supported reaches more.
+
+**In HabitPuck:** tracking is the first product. Targets and reminders come after it, and just tracking is a complete use.
+
 ## How long it takes
 
 The famous 66 days come from a study with 96 volunteers over 84 days. The figure is the median of the 39 people whose data fitted the model well. Their range was 18 to 254 days, and everything beyond day 84 is extrapolated [4]. Exercise habits appeared slower than drinking or eating habits, but the difference was not statistically significant.
 
 A 2024 review of 20 studies with 2,601 participants reports medians of 59 to 66 days and individual times from 4 to 335 days [5].
+
+The "21 days" of popular advice come from no study at all. A plastic surgeon observed in a 1960 self-help book that his patients needed about three weeks to get used to their new faces, and the number wandered from there [35].
 
 **In HabitPuck:** no promise and no countdown. The log keeps everything, so you can look at your own curve.
 
@@ -51,13 +62,15 @@ The largest field experiment on the topic followed more than 60,000 gym members 
 
 Seven studies compared logs that highlight an intact streak with logs that highlight a broken one. People were more likely to continue when they saw an intact streak. What counted was how the log *presented* the past, not what had happened. The harm was smaller when a broken streak could be repaired, and larger when people blamed themselves for the break [7].
 
+Outside the lab, the largest operator of streaks reports more than 600 A/B tests on theirs and says retention is most fragile in the first seven days [36]. That is a company talking about its own product, not a study, and it is about coming back, not about whether the habit does anybody good.
+
 **In HabitPuck:** there are no streaks. We had them and planned a forgiving version, then took them out: days in a row say nothing about something you do every three days, and the part of them that motivates comes with the part that hurts. Instead there is a *habit level*, the share of your target you reached in the last weeks. **That it motivates better is not shown.** We know of no study that compares the two, and giving up intact streaks may cost something.
 
 ## Cues and plans
 
-Plans of the form "when I have brushed my teeth, I read one page" had a medium-to-large effect across 94 tests of all kinds of goals [8]. For physical activity the effect is smaller: small to medium in one meta-analysis [9], about 0.25 standard deviations with reinforcement in another [10], and lower still in recent work [11]. It costs one sentence, so it is still worth it.
+Plans of the form "when I have brushed my teeth, I read one page" had a medium-to-large effect across 94 tests of all kinds of goals [8]. A 2024 update across 642 tests confirmed the effect and measured it smaller on average, between 0.27 and 0.66 standard deviations depending on the outcome, larger with a real if-then format and with rehearsal [28]. For physical activity the effect is smaller: small to medium in one meta-analysis [9], about 0.25 standard deviations with reinforcement in another [10], and lower still in recent work [11]. It costs one sentence, so it is still worth it.
 
-Habit theory points the same way: repetition in a stable context is what makes behaviour automatic [12].
+Habit theory points the same way: repetition in a stable context is what makes behaviour automatic [12]. Two diary studies show the context: 35% and 43% of everything people did was performed almost daily in the same place, and habitual actions came with less stress than nonhabitual ones [30]. The numbers count what already runs in a stable life, not what a product can automate.
 
 **In HabitPuck:** an optional cue per habit, and the advice to give the puck a fixed place.
 
@@ -71,19 +84,31 @@ Timing reminders to the situation sounds convincing, but a review of such system
 
 In five studies, how much people enjoyed an activity in the moment predicted whether they kept it up. Distant benefits did not predict it as well [15]. This is about liking the activity itself. A vibration is not the same thing, so we treat good feedback as good craft and not as a proven driver.
 
+Enjoyment can even carry a behaviour for a while when it is tied to it: gym visits rose by up to half while tempting audiobooks worked only at the gym, then sank again over time, and teaching people the trick added little [33] [34].
+
 In a meta-regression on physical activity habits, help with solving problems went along with stronger habits, social rewards with weaker ones [16].
 
 **In HabitPuck:** instant, pleasant confirmation. No points, badges or leaderboards.
 
+## Points and games
+
+Gamified programmes do move behaviour: across 16 trials with 2,407 people, physical activity rose by a small to medium amount (g = 0.42). Against real programmes without game elements the advantage shrank to g = 0.23, and about 14 weeks after the end only g = 0.15 remained [37]. A review of health apps found slightly better activity and weight outcomes when apps used gamification, and nothing about which element did it [38]. No review isolates streaks, badges or points, and none measures habits rather than activity.
+
+**In HabitPuck:** no points, badges or leagues. The pleasure comes from the tap, the sound and the level, not from a game.
+
 ## Fresh starts
 
-People take up goals more often at the start of a week, month or year [17]. But resetting someone's numbers helps only after a weak phase. After a strong one it *lowers* motivation [18].
+People take up goals more often at the start of a week, month or year [17], and observation data from city cycling shows the same pattern [39]. But resetting someone's numbers helps only after a weak phase. After a strong one it *lowers* motivation [18].
 
-**In HabitPuck:** new weeks and months simply begin. Nothing you achieved is wiped.
+Life events work like landmarks: after a move, a behaviour change intervention reached more people, because the move had disturbed old habits and something new could settle [31].
+
+**In HabitPuck:** new weeks and months simply begin. Nothing you achieved is wiped. A puck that has just arrived on a shelf is such a moment: the first weeks with it are the best ones to start.
 
 ## Not doing something
 
 Most of the research above is about *starting* something. Stopping works differently. In diary studies, people held back strong bad habits best by watching themselves closely in the moment, and an experiment supported this. For ordinary temptations that was not the best strategy [25]. The help is needed when the old cue shows up, not in the evening.
+
+The clinical version of watching closely is habit reversal training. A meta-analysis of 18 studies with 575 people found it effective for repetitive behaviours such as tics, stuttering and nail biting [32]. It works with a therapist in clinical settings, which says nothing about noting a temptation on a shelf device.
 
 **In HabitPuck:** a habit can be something to *avoid*. You note it on the puck when it happens, not at night that it did not. That is close to watching yourself in the moment, but it is not the same: the studies are about holding back, we only record. Whether it helps is an [open question](questions.md).
 
@@ -105,7 +130,7 @@ The main reasons former users of activity trackers gave were lost motivation and
 
 **"Your phone drains your brain."** A well-known 2017 study reported that the mere presence of a smartphone reduces cognitive capacity [20]. A direct replication found no effect [21]. One meta-analysis found no overall effect [22], another a small one limited to working memory [23], a third a small negative effect that also includes phone *use* [24]. None of them measured habits. The honest argument for a separate device is simpler: it is always visible, does one thing, and has nothing else on it. What little is known about that is in [devices.md](devices.md).
 
-We also do not claim that HabitPuck makes habits form faster, that vibration is a reward in the scientific sense, or that a dedicated device beats an app.
+We also do not claim that HabitPuck makes habits form faster, that vibration is a reward in the scientific sense, that a dedicated device beats an app, or that the review draws conclusions for you: it lays out the log, the insights are yours.
 
 ## References
 
@@ -136,5 +161,17 @@ We also do not claim that HabitPuck makes habits form faster, that vibration is 
 25. Quinn et al. (2010). Can't control yourself? Monitor those bad habits. *Personality and Social Psychology Bulletin* 36(4). [doi:10.1177/0146167209360665](https://doi.org/10.1177/0146167209360665)
 26. Conner et al. (2022). Goal prioritization and behavior change. *Health Psychology* 41(5). [doi:10.1037/hea0001149](https://doi.org/10.1037/hea0001149). Read in a [summary](https://www.psychologytoday.com/us/blog/your-future-self/202205/another-way-moving-toward-your-health-goals)
 27. Effectiveness of interventions for changing more than one behavior at a time to manage chronic conditions (2024). *Annals of Behavioral Medicine* 58(6). [Article](https://pmc.ncbi.nlm.nih.gov/articles/PMC11112274)
+28. Sheeran, Listrom & Gollwitzer (2024). The when and how of planning: Meta-analysis of the scope and components of implementation intentions in 642 tests. *European Review of Social Psychology* 36(1). [doi:10.1080/10463283.2024.2334563](https://doi.org/10.1080/10463283.2024.2334563)
+29. Sheeran & Webb (2016). The intention-behaviour gap. *Social and Personality Psychology Compass* 10(9). [doi:10.1111/spc3.12265](https://doi.org/10.1111/spc3.12265)
+30. Wood, Quinn & Kashy (2002). Habits in everyday life: Thought, emotion, and action. *Journal of Personality and Social Psychology* 83(6). [PDF](https://dornsife.usc.edu/wendy-wood/wp-content/uploads/sites/183/2023/10/Wood.Quinn_.Kashy_.2002_Habits_in_everyday_life.pdf)
+31. Verplanken & Roy (2016). Empowering interventions to promote sustainable lifestyles: Testing the habit discontinuity hypothesis in a field experiment. *Journal of Environmental Psychology*. [Article](https://www.sciencedirect.com/science/article/pii/S0272494415300487)
+32. Bate et al. (2011). The efficacy of habit reversal therapy for tics, habit disorders, and stuttering: a meta-analytic review. [PubMed](https://pubmed.ncbi.nlm.nih.gov/21549664/)
+33. Milkman, Minson & Volpp (2014). An evaluation of temptation bundling. [NBER](https://www.nber.org/roybal/6418-evaluation-temptation-bundling)
+34. Milkman et al. (2020). Teaching temptation bundling to boost exercise: A field experiment. [Article](https://www.sciencedirect.com/science/article/pii/S074959782030385X)
+35. UCL Health Chatter (2012). Busting the 21 days habit formation myth. [Blog](https://blogs.ucl.ac.uk/bsh/2012/06/29/busting-the-21-days-habit-formation-myth/)
+36. Duolingo (2024). Improving the streak: Forming habits one lesson at a time. [Blog](https://blog.duolingo.com/improving-the-streak/)
+37. Evaluating the effectiveness of gamification on physical activity (2022). *Journal of Medical Internet Research* 24(1). [Article](https://www.jmir.org/2022/1/e26779)
+38. Effect of digital health applications with or without gamification on physical activity and cardiometabolic risk factors (2024). *eClinicalMedicine*. [PubMed](https://pubmed.ncbi.nlm.nih.gov/39764571/)
+39. Urban active transportation behaviour is sensitive to the fresh start effect (2025). [Paper](https://www.researchgate.net/publication/386474686_Urban_Active_Transportation_Behaviour_is_Sensitive_to_the_Fresh_Start_Effect_Triangulating_observational_evidence_from_real_world_data)
 
 Most entries were checked against abstracts and summaries, not full texts. Corrections are welcome.
