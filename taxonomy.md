@@ -14,6 +14,8 @@ So we split a habit into three parts that do not depend on each other:
 
 Only the first part is needed. None of them limits another. "Everything social is weekly" would be a prejudice, not a system.
 
+Reviewing is not a fourth part of a habit. It is not in its configuration: it is the [second of the two ways](pillars.md) we support, and it builds on what was tracked. That is where the categories pay off again. Domains and kinds give the log its structure, so patterns become visible in your own data, for example that the habits of your body run themselves while the mindful ones struggle. What that means is for you to say. The app does not know what is missing in someone's life.
+
 ## From the bottom up
 
 We started with real habits, not with categories: drinking water, reading, calling someone, tidying one surface, practising an instrument, going to bed on time. Then we looked for the smallest set of kinds that gives each of them a place.
@@ -36,7 +38,7 @@ That changed the first draft in several ways:
 
 - **Behaviour, not goals.** "Get fitter" cannot be ticked off. "Walk around the block" can.
 - **If it cannot be measured, it is too big.** Cut it down until it can.
-- **Categories help you find something, once.** You choose a domain when you create a habit. On the puck they are only a colour and a picture, never a step on the way to a glass of water.
+- **Categories help you find something, and later they help you read.** You choose a domain when you create a habit. On the puck they are only a colour and a picture, never a step on the way to a glass of water. In the review they are the structure of your own log.
 - **No balance score.** An empty domain is not a flaw. The app does not know what is missing in someone's life.
 
 ## Where it creaks
