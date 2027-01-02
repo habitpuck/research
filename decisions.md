@@ -18,6 +18,8 @@ What we decided while building HabitPuck, and why. **Based on** says how much is
 
 **Logging takes one tap.** *Evidence, good.* [Recording what you do](evidence.md#recording-what-you-do) is the best supported technique of all. Every extra step works against it.
 
+**One execution of a habit is a habiton.** *Principle.* The word had drifted: the API said *set*, the log said *attempt*, the setup said *entry*. One word for the smallest unit of a habit has to fit a dead hang, a glass of water and a noted swear alike, so it became a coinage: as the photon is to light, the habiton is to a habit. An attempt keeps its job as a habiton below its target. The API keeps *set* as its field name, the rest of the product says habiton. Naming rules: [pillars.md](pillars.md).
+
 **You can count without wanting anything.** *Evidence, moderate.* A habit needs no goal. In phone-based activity programmes, [recording alone brought a clear gain](evidence.md#recording-what-you-do). And "how often do I open the fridge?" is a fair question on its own.
 
 **A target you missed does not count, but it is kept.** *Principle.* 40 of 60 seconds is not done, otherwise the target means nothing. But it is not nothing either, so we call it an attempt. It stays in the log and in the calendar, and a second number can show what it would be if every attempt counted.
@@ -62,7 +64,7 @@ What we decided while building HabitPuck, and why. **Based on** says how much is
 
 **The puck shows today, the web app the past.** *Principle.* First we wanted to leave all charts to other programs. But not everyone runs Home Assistant, and looking back is when a log pays off. So calendars, months and a review of the year belong in HabitPuck itself. They describe and never judge.
 
-**What you did stays, whatever you change.** *Principle.* A set that reached its target stays done. How often it should happen is a matter of today: the past is read with the habit as it is now.
+**What you did stays, whatever you change.** *Principle.* A habiton that reached its target stays done. How often it should happen is a matter of today: the past is read with the habit as it is now.
 
 **Never how much time is left.** *Principle.* Some trackers show a whole life as dots. That drives some people and [frightens others](voices.md). We look back at what was done, and only when asked.
 
@@ -81,6 +83,7 @@ What we decided while building HabitPuck, and why. **Based on** says how much is
 | Motivational quotes | We know of no evidence for them, and they get old fast |
 | "One of several is enough", with tags and groups | We had built it, and it was too hard to explain. "Some fresh air" can be a walk or the balcony, so the idea is good. It may come back in a simpler form |
 | Recognising activities by sensor | A promise we could not keep. Counting how often a door moves is another matter, the puck need not know what it is |
+| Rep, tick, vote or bit as the name for one execution | Rep is gym slang and would celebrate a noted relapse, tick names the button and is already a mode, vote becomes a ballot in German, bit belongs to computers |
 
 ## Who it is for
 

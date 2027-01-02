@@ -11,7 +11,7 @@ Two things to know first:
 
 | Finding | Confidence | What HabitPuck does with it |
 |---|---|---|
-| Recording what you do helps you do it | good | Logging a set is the core of the product |
+| Recording what you do helps you do it | good | Logging a habiton is the core of the product |
 | Intentions alone do not make behaviour | good | Tracking first, targets and reminders later |
 | Habits take months, and it varies hugely | good | No "21 days" or "66 days" countdown |
 | One missed day does no measurable harm | moderate | A miss is shown neutrally |
