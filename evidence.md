@@ -62,7 +62,7 @@ The largest field experiment on the topic followed more than 60,000 gym members 
 
 Seven studies compared logs that highlight an intact streak with logs that highlight a broken one. People were more likely to continue when they saw an intact streak. What counted was how the log *presented* the past, not what had happened. The harm was smaller when a broken streak could be repaired, and larger when people blamed themselves for the break [7].
 
-Outside the lab, the largest operator of streaks reports more than 600 A/B tests on theirs and says retention is most fragile in the first seven days [36]. That is a company talking about its own product, not a study, and it is about coming back, not about whether the habit does anybody good.
+Outside the lab, a product manager of Duolingo reports more than 600 experiments on its streak, and says that people are most likely to drop out in the first seven days [36]. That is a company talking about its own product, not a study, and it is about coming back, not about whether the habit does anybody good.
 
 **In HabitPuck:** there are no streaks. We had them and planned a forgiving version, then took them out: days in a row say nothing about something you do every three days, and the part of them that motivates comes with the part that hurts. Instead there is a *habit level*, the share of your target you reached in the last weeks. **That it motivates better is not shown.** We know of no study that compares the two, and giving up intact streaks may cost something.
 
@@ -102,9 +102,9 @@ People take up goals more often at the start of a week, month or year [17], and 
 
 Life events work like landmarks: after a move, a behaviour change intervention reached more people, because the move had disturbed old habits and something new could settle [31].
 
-The oldest observation of this kind comes from the military. About one in five US soldiers in Vietnam showed signs of heroin dependence, yet only about one in a hundred was dependent again in the first year back home, although one in ten tried the drug [42]. The cues of the old context, the place, the people, the boredom, were gone, and the habit went with them. A later review warns against reading the case as an experiment: few of the men injected, most had used the drug for less than a year, and those who had used opiates before the war relapsed more often [43]. The case still shaped the idea that context, not willpower alone, holds a habit.
+The oldest observation of this kind comes from the military. One in five US soldiers interviewed after their return from Vietnam had been dependent on heroin or opium there. In the first year at home it was about one in a hundred of all returnees, and about one in eight of those who had been dependent before [42] [44]. That was surprisingly few. The old surroundings were gone, but so were cheap and pure drugs and a setting in which using them was accepted, and a later review explains the numbers with exactly these differences [43]. Men who had used opiates before the war relapsed more often. This is one unusual case, and it is about dependence, not about everyday habits. So it is a hint that context matters next to willpower, and no proof.
 
-**In HabitPuck:** new weeks and months simply begin. Nothing you achieved is wiped. A puck that has just arrived on a shelf is such a moment: the first weeks with it are the best ones to start.
+**In HabitPuck:** new weeks and months simply begin. Nothing you achieved is wiped. A puck that has just arrived on a shelf may be such a moment. That is our guess, nobody has looked.
 
 ## Not doing something
 
@@ -187,15 +187,16 @@ We also do not claim that HabitPuck makes habits form faster, that vibration is 
 31. Verplanken & Roy (2016). Empowering interventions to promote sustainable lifestyles: Testing the habit discontinuity hypothesis in a field experiment. *Journal of Environmental Psychology*. [Article](https://www.sciencedirect.com/science/article/pii/S0272494415300487)
 32. Bate et al. (2011). The efficacy of habit reversal therapy for tics, habit disorders, and stuttering: a meta-analytic review. [PubMed](https://pubmed.ncbi.nlm.nih.gov/21549664/)
 33. Milkman, Minson & Volpp (2014). An evaluation of temptation bundling. [NBER](https://www.nber.org/roybal/6418-evaluation-temptation-bundling)
-34. Milkman et al. (2020). Teaching temptation bundling to boost exercise: A field experiment. [Article](https://www.sciencedirect.com/science/article/pii/S074959782030385X)
+34. Kirgios et al. (2020). Teaching temptation bundling to boost exercise: A field experiment. [Article](https://www.sciencedirect.com/science/article/pii/S074959782030385X)
 35. UCL Health Chatter (2012). Busting the 21 days habit formation myth. [Blog](https://blogs.ucl.ac.uk/bsh/2012/06/29/busting-the-21-days-habit-formation-myth/)
-36. Duolingo (2024). Improving the streak: Forming habits one lesson at a time. [Blog](https://blog.duolingo.com/improving-the-streak/)
+36. Shuttleworth (2024). Behind the product: Duolingo streaks. *Lenny's Podcast*. [Episode](https://www.lennysnewsletter.com/p/jackson-shuttleworth)
 37. Evaluating the effectiveness of gamification on physical activity (2022). *Journal of Medical Internet Research* 24(1). [Article](https://www.jmir.org/2022/1/e26779)
 38. Effect of digital health applications with or without gamification on physical activity and cardiometabolic risk factors (2024). *eClinicalMedicine*. [PubMed](https://pubmed.ncbi.nlm.nih.gov/39764571/)
 39. Urban active transportation behaviour is sensitive to the fresh start effect (2025). [Paper](https://www.researchgate.net/publication/386474686_Urban_Active_Transportation_Behaviour_is_Sensitive_to_the_Fresh_Start_Effect_Triangulating_observational_evidence_from_real_world_data)
 40. Keppel et al. (2025). Situated Artifacts Amplify Engagement in Physical Activity. *DIS '25*. [PDF](https://sven-mayer.com/wp-content/uploads/2026/03/keppel2025situated.pdf)
 41. Wannamaker, Kollannur, Dörk & Willett (2021). I/O Bits: User-Driven, Situated, and Dedicated Self-Tracking. *DIS 2021*. [Record](https://uclab.fh-potsdam.de/publications/io-bits-user-driven-situated-and-dedicated-self)
-42. Robins, Davis & Goodwin (1974). How permanent was Vietnam drug addiction? *American Journal of Public Health* 64(12 Suppl). [PDF](https://ajph.aphapublications.org/doi/pdf/10.2105/AJPH.64.12_Suppl.38)
-43. Hall (2017). Lee Robins' studies of heroin use among US Vietnam veterans. *Addiction* 112(1). [PubMed](https://pubmed.ncbi.nlm.nih.gov/27650054/)
+42. Robins, Davis & Nurco (1974). How permanent was Vietnam drug addiction? *American Journal of Public Health* 64(12 Suppl). [Article](https://pmc.ncbi.nlm.nih.gov/articles/PMC1775687)
+43. Hall & Weier (2017). Lee Robins' studies of heroin use among US Vietnam veterans. *Addiction* 112(1). [PubMed](https://pubmed.ncbi.nlm.nih.gov/27650054/)
+44. Robins. Vietnam: Follow-up study. Her own summary in an encyclopedia. [Entry](https://encyclopedia.com/education/encyclopedias-almanacs-transcripts-and-maps/vietnam-follow-study)
 
 Most entries were checked against abstracts and summaries, not full texts. Corrections are welcome.

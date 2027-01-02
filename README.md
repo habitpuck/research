@@ -2,7 +2,7 @@
 
 Why HabitPuck works the way it does.
 
-[HabitPuck](https://github.com/habitpuck/habitpuck) is a small round habit tracker for the home. This repo collects the reasons behind it: studies, other trackers, and the decisions we drew from them, including the ideas we dropped. If you only want to use HabitPuck, read the [user guide](https://github.com/habitpuck/habitpuck/tree/main/docs/user) instead.
+[HabitPuck](https://github.com/habitpuck/habitpuck) is a simple but powerful habit tracker: a device for your home, and a web app to set it up and look back. This repo collects the reasons behind it: studies, other trackers, and the decisions we drew from them, including the ideas we dropped. If you only want to use HabitPuck, read the [user guide](https://github.com/habitpuck/habitpuck/tree/main/docs/user) instead.
 
 ## What is here
 
