@@ -1,6 +1,6 @@
 # Evidence
 
-What studies say about building habits, how sure we are, and what HabitPuck makes of it. Checked against the sources on 2026-12-31, *How many at once* on 2027-01-01, and widened with the [horizon scan](horizon.md) on 2027-01-02. How we sort what we find is in [pillars.md](pillars.md).
+What studies say about building habits, how sure we are, and what HabitPuck makes of it. Checked against the sources on 2026-12-31, *How many at once* on 2027-01-01, and widened with a scan of the wider field on 2027-01-02. How we sort what we find is in [pillars.md](pillars.md).
 
 Two things to know first:
 

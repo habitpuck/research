@@ -25,3 +25,15 @@ HabitPuck keeps every entry, and you can download the log as CSV. That is enough
 What you learn is about you. One person cannot tell whether something works for others, and wanting it to work changes the outcome.
 
 If you share your results, include what did not work. That is what is missing everywhere.
+
+## To read
+
+Leads from the scan of 2027-01-02, kept here until they are read. What held up is in [evidence.md](evidence.md) already.
+
+| Lead | What it is | Status |
+|---|---|---|
+| From intention to automaticity (*Educational Psychology Review*, 2026) [Article](https://link.springer.com/article/10.1007/s10648-026-10235-3) | Daily reports of intention, behaviour and automaticity in students' everyday lives, the closest method to what we would want to run ourselves | not read in full |
+| A second dopamine signal for repetition (*Nature*, 2025) [Article](https://www.nature.com/articles/s41586-025-09008-9) | In mice, one dopamine signal reacts to reward, another to mere repetition. Basic neuroscience, early, and not about products | not read in full |
+| Habit formation in the lab (*Cognitive, Affective, & Behavioral Neuroscience*, 2025) [Article](https://link.springer.com/article/10.3758/s13415-025-01300-5) | Motor sequence learning as a model of how actions become automatic. Far from products, listed so the field is complete | not read in full |
+| Glanceable smartwatch feedback (*JMIR mHealth*, 2026) [Article](https://mhealth.jmir.org/2026/1/e81972) and the glanceable design space (UbiComp 2016) [Paper](https://dl.acm.org/doi/abs/10.1145/2971648.2971754) | How to design information that can be taken in at a glance. Belongs in [devices.md](devices.md), for the puck's face | partly read |
+| Fresh starts in city cycling (2025) [Paper](https://www.researchgate.net/publication/386474686_Urban_Active_Transportation_Behaviour_is_Sensitive_to_the_Fresh_Start_Effect_Triangulating_observational_evidence_from_real_world_data) | More cycling after temporal landmarks, from observation data | cited in [evidence.md](evidence.md), not read in full |

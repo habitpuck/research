@@ -23,7 +23,7 @@ flowchart LR
 | **Track** | What did I do? | Effortless logging on the puck, offline first | [evidence.md](evidence.md): recording, how long it takes, missing a day, why people stop; [devices.md](devices.md) |
 | **Review** | What does my own log show? | Patterns made visible, described, never explained | [evidence.md](evidence.md): streaks and levels, fresh starts; the [rules for numbers](https://github.com/habitpuck/habitpuck/blob/main/docs/planning/looking-back.md#rules-for-numbers) in the code repo |
 | **Build** | How do I keep it up? | Targets, cues, reminders, a warm return | [evidence.md](evidence.md): cues and plans, reminders, immediate rewards, how many at once |
-| **Break** | How do I do it less? | Habits to avoid, noted in the moment, days without | [evidence.md](evidence.md): not doing something; habit reversal training in [horizon.md](horizon.md) |
+| **Break** | How do I do it less? | Habits to avoid, noted in the moment, days without | [evidence.md](evidence.md): not doing something; habit reversal training |
 
 Track and review serve build and break. The review exists so that a builder or breaker can see their own patterns and act: HabitPuck makes patterns visible, the insights are the user's. The rule in the code repo is *describe, do not explain*.
 
